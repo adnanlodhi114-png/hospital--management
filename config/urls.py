@@ -38,3 +38,10 @@ urlpatterns = [
     path("search/",include("apps.search.urls"),),
     path("chatbot/", include("apps.chatbot.urls")),
 ]
+from .api_views import *
+urlpatterns += [
+path("api/patient/",patients_api),
+path("api/billing/",billing_api),
+path("api/payments/",payments_api),
+path("api/opd/",opd_api),
+]
