@@ -8,3 +8,7 @@ patients_api=make(P,"patient")
 billing_api=make(B,"billing")
 payments_api=make(Y,"payments")
 opd_api=make(A,"opd")
+from apps.medical_records.models import Disease as D, EmergencyCase as E, LabTestOrder as L
+diseases_api=make(D,"disease")
+emergency_api=make(E,"emergency")
+lab_api=make(L,"lab")

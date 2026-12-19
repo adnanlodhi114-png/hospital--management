@@ -32,3 +32,11 @@ htmlcov/
 
 *.sqlite3
 demo_accounts.csv
+venv/
+node_modules/
+target/
+*.log
+db.sqlite3
+databases/
+__pycache__/
+.env

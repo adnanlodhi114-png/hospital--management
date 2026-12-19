@@ -1,0 +1,9 @@
+Patient Profile: Python Django, PostgreSQL
+Disease Management: Legacy PHP,MYSQL
+OPD Management: Java Spring Boot, PostgreSQL
+Emergency Management: Legacy Model,MySQL
+Lab Test Management: Node.js,MongoDB
+Billing: Python Django, PostgreeSQL
+Central Repository: Python ETL, PostreeSQL Warehouse
+Payments: JazzCash,Easypaisa, PayFast
+Notifications:Email and WhatsApp

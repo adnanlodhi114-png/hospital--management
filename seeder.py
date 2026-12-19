@@ -82,7 +82,6 @@ def seed_data():
             DoctorProfile.objects.create(
                 user=user,
                 hospital=default_hospital,
-                department=departments_pool.get(doc['department']),
                 specialization=doc.get('specialization', 'General Practice'),
                 qualification="MBBS, MD",
                 experience_years=doc.get('experience_years', 5),
@@ -112,13 +111,10 @@ def seed_data():
             NurseProfile.objects.create(
                 user=user,
                 hospital=default_hospital,
-                department=departments_pool.get(nurse['department']),
                 qualification="BSc in Nursing",
                 experience_years=nurse.get('experience_years', 3),
                 phone=nurse.get('phone', '+8801800000000'),
                 skills="Patient Care, ICU Support, Emergency Response",
-                hourly_rate=nurse.get('hourly_rate', 200),
-                is_available_for_homecare=nurse.get('is_available_for_homecare', True),
                 bio="Dedicated professional nurse."
             )
 

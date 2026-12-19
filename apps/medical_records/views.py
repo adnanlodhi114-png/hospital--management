@@ -130,7 +130,7 @@ def consultation_detail(request, consultation_id):
         Consultation.objects.select_related(
             "patient",
             "doctor",
-            "appointment_doctor__user",
+            "appointment__doctor__user",
         ),
         id=consultation_id,
     )
@@ -505,6 +505,14 @@ def update_lab_order(request, order_id):
                 return redirect(
                     "medical_records:lab_orders"
                 )    
+
+    else:
+        form = LabOrderUpdateForm(initial={
+            "status": order.status,
+            "result": order.result,
+            "notes": order.notes,
+        })
+    return render(request, "medical_records/lab_order_update.html", {"order": order, "form": form})
 
 User = get_user_model()
 

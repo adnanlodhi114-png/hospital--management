@@ -44,4 +44,7 @@ path("api/patient/",patients_api),
 path("api/billing/",billing_api),
 path("api/payments/",payments_api),
 path("api/opd/",opd_api),
+path("api/disease/",diseases_api),
+path("api/emergency/",emergency_api),
+path("api/lab/",lab_api),
 ]

@@ -130,6 +130,9 @@ class Payment(models.Model):
         CARD = "CARD", "Card"
         MOBILE_BANKING = "MOBILE_BANKING", "Mobile Banking"
         BANK_TRANSFER = "BANK_TRANSFER", "Bank Transfer"
+        JAZZCASH = "JAZZCASH", "JazzCash"
+        EASYPAISA = "EASYPAISA", "Easypaisa"
+        PAYFAST = "PAYFAST", "PayFast"
 
     bill = models.ForeignKey(
         Bill,

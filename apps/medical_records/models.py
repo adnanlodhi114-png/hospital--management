@@ -284,3 +284,12 @@ class LabTestOrder(models.Model):
 
     def __str__(self):
         return self.order_id
+
+class Disease(models.Model):
+    name=models.CharField(max_length=200)
+    symptoms=models.TextField(blank=True)
+
+class EmergencyCase(models.Model):
+    patient_name=models.CharField(max_length=200)
+    condition=models.CharField(max_length=200)
+    status=models.CharField(max_length=50)
